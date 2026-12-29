@@ -73,6 +73,15 @@ li.navbar {
 
 }
 
+/* Style to center a profile pic */
+.prof_pic {
+  border-radius:25px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
 /* Style all font awesome icons */
 .fa {
   padding: 20px;
